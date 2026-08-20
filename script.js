@@ -60,6 +60,8 @@ const buttonAction = (value) => {
 
     lastOperator = value;
 
+    console.log(lastOperator);
+
     // ================================
 
     // Getting the last character
@@ -86,6 +88,7 @@ const buttonAction = (value) => {
     }
 
     if (!lastOperator && strToDisplay.includes(".")) {
+      return;
     }
   }
 
